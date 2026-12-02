@@ -3,33 +3,33 @@
 # at the start of each new week in case new packages were added.
 
 # --- Week 1 ---
-pandas>=2.0
-numpy>=1.24
-scikit-learn>=1.3
-matplotlib>=3.7
-seaborn>=0.12
-joblib>=1.3
-jupyter>=1.0
-ipykernel>=6.25
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+# jupyter>=1.0  (not installed; VS Code only needs ipykernel)
+ipykernel==7.4.0
 
 # --- Week 3 ---
-boto3>=1.34
+boto3==1.44.17
 
 # --- Week 5 ---
-fastapi>=0.110
-uvicorn>=0.29
-requests>=2.31
+fastapi==0.165.0
+uvicorn==0.55.0
+requests==2.34.2
 
 # --- Week 7 ---
-fairlearn>=0.10
-shap>=0.44
+fairlearn==0.15.0
+shap==0.54.1
 
 # --- Week 8 ---
-locust>=2.20
+locust==2.47.0
 
 # --- Week 9 ---
-mlflow>=2.10
-pytest>=8.0
-pyyaml>=6.0
-evidently>=0.4
-scipy>=1.11
+mlflow==3.18.0
+pytest==9.2.0
+pyyaml==6.0.4
+evidently==0.7.23
+scipy==1.18.1

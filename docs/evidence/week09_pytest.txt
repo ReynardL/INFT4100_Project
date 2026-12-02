@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.13, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Reyna\Desktop\INFT4100_Project\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Reyna\Desktop\INFT4100_Project
+configfile: pyproject.toml
+plugins: anyio-4.16.0, Faker-40.63.0, locust-2.47.0, platformdirs-4.14.9
+collecting ... collected 4 items
+
+tests/test_pipeline.py::test_generate_transactions_returns_expected_columns PASSED [ 25%]
+tests/test_pipeline.py::test_generate_transactions_is_reproducible PASSED [ 50%]
+tests/test_pipeline.py::test_fraud_rate_ballpark PASSED                  [ 75%]
+tests/test_pipeline.py::test_model_features_match_deployment_config PASSED [100%]
+
+============================== 4 passed in 0.74s ==============================
