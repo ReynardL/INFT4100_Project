@@ -1,0 +1,59 @@
+{
+ "service": {
+  "cluster": "arn:aws:ecs:us-east-1:842675996509:cluster/default",
+  "serviceName": "fraudguard-api",
+  "serviceArn": "arn:aws:ecs:us-east-1:842675996509:service/default/fraudguard-api",
+  "infrastructureRoleArn": "arn:aws:iam::842675996509:role/FraudGuardEcsInfrastructureRole",
+  "status": {
+   "statusCode": "ACTIVE"
+  },
+  "activeConfigurations": [
+   {
+    "serviceRevisionArn": "arn:aws:ecs:us-east-1:842675996509:service-revision/default/fraudguard-api/0796569282347013984",
+    "executionRoleArn": "arn:aws:iam::842675996509:role/FraudGuardEcsTaskExecutionRole",
+    "taskDefinitionArn": "arn:aws:ecs:us-east-1:842675996509:task-definition/default-fraudguard-api:1",
+    "cpu": "256",
+    "memory": "512",
+    "cpuArchitecture": "X86_64",
+    "networkConfiguration": {
+     "securityGroups": [
+      "sg-0bfefbc176f176af5"
+     ],
+     "subnets": [
+      "subnet-0a88b743fdff90342",
+      "subnet-0f50a0e467cd24e77",
+      "subnet-0ea720ed4ad401a32",
+      "subnet-07e08353a2557a6c8",
+      "subnet-022d733d47b4d4391",
+      "subnet-0860eb68565e590d7"
+     ]
+    },
+    "healthCheckPath": "/health",
+    "primaryContainer": {
+     "image": "842675996509.dkr.ecr.us-east-1.amazonaws.com/fraudguard-api:latest",
+     "containerPort": 8000,
+     "awsLogsConfiguration": {
+      "logGroup": "/aws/ecs/default/fraudguard-api-f271",
+      "logStreamPrefix": "ecs"
+     },
+     "environment": []
+    },
+    "scalingTarget": {
+     "minTaskCount": 1,
+     "maxTaskCount": 1,
+     "autoScalingMetric": "AVERAGE_CPU",
+     "autoScalingTargetValue": 60
+    },
+    "ingressPaths": [
+     {
+      "accessType": "PUBLIC",
+      "endpoint": "https://fr-f1204add3a024941b88221bc9a54e641.ecs.us-east-1.on.aws"
+     }
+    ],
+    "createdAt": "2026-12-01 21:09:50.470000-05:00"
+   }
+  ],
+  "createdAt": "2026-12-01 21:09:50.470000-05:00",
+  "updatedAt": "2026-12-01 21:09:50.529000-05:00"
+ }
+}

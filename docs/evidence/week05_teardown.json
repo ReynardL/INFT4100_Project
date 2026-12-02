@@ -1,0 +1,9 @@
+{
+ "service_status": "INACTIVE",
+ "ecs_services_left": [],
+ "load_balancers_left": [],
+ "ecr_repos_left": [
+  "studyhelper"
+ ],
+ "checked_at": "2026-12-01 21:27:08 Eastern Standard Time"
+}
