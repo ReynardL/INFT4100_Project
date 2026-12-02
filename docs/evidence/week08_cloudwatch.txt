@@ -1,0 +1,32 @@
+CloudWatch during the Week 8 Locust run (UTC; 50 users, 21:38-21:42 EST)
+
+ALB RequestCountPerTarget (Sum per minute; scaling target was 300):
+2026-12-02T02:37:00+00:00	143.0
+2026-12-02T02:38:00+00:00	1652.0
+2026-12-02T02:39:00+00:00	1996.0
+2026-12-02T02:40:00+00:00	2112.0
+2026-12-02T02:41:00+00:00	2173.0
+2026-12-02T02:42:00+00:00	383.0
+2026-12-02T02:43:00+00:00	0.0
+
+ECS service CPUUtilization (Maximum %, 0.25 vCPU task):
+2026-12-02T02:36:00+00:00	0.0
+2026-12-02T02:37:00+00:00	29.811561971902844
+2026-12-02T02:38:00+00:00	99.89366912841797
+2026-12-02T02:39:00+00:00	100.0
+2026-12-02T02:40:00+00:00	98.31739807128906
+2026-12-02T02:41:00+00:00	97.5134506225586
+2026-12-02T02:42:00+00:00	54.87736129760742
+2026-12-02T02:43:00+00:00	0.6357828974723816
+2026-12-02T02:44:00+00:00	0.6363658308982849
+
+Alarm history:
+2026-12-02T02:36:06.277000+00:00	TargetTracking-service/default/fraudguard-api-AlarmHigh-90fcd7d0-857f-4a04-9b9f-62b18084076e	Alarm "TargetTracking-service/default/fraudguard-api-AlarmHigh-90fcd7d0-857f-4a04-9b9f-62b18084076e" created
+2026-12-02T02:36:06.347000+00:00	TargetTracking-service/default/fraudguard-api-AlarmLow-fb2be7db-b687-4b6f-998d-317434b45485	Alarm "TargetTracking-service/default/fraudguard-api-AlarmLow-fb2be7db-b687-4b6f-998d-317434b45485" created
+2026-12-02T02:36:31.631000+00:00	default/fraudguard-api/RollbackAlarm	Alarm "default/fraudguard-api/RollbackAlarm" created
+2026-12-02T02:38:02.923000+00:00	default/fraudguard-api/RollbackAlarm	Alarm updated from INSUFFICIENT_DATA to OK
+2026-12-02T02:40:51.054000+00:00	TargetTracking-service/default/fraudguard-api-AlarmHigh-90fcd7d0-857f-4a04-9b9f-62b18084076e	Alarm updated from INSUFFICIENT_DATA to OK
+2026-12-02T02:41:05.543000+00:00	TargetTracking-service/default/fraudguard-api-AlarmLow-fb2be7db-b687-4b6f-998d-317434b45485	Alarm updated from INSUFFICIENT_DATA to OK
+2026-12-02T02:42:12.928000+00:00	TargetTracking-service/default/fraudguard-api-AlarmHigh-90fcd7d0-857f-4a04-9b9f-62b18084076e	Alarm "TargetTracking-service/default/fraudguard-api-AlarmHigh-90fcd7d0-857f-4a04-9b9f-62b18084076e" deleted
+2026-12-02T02:42:12.928000+00:00	TargetTracking-service/default/fraudguard-api-AlarmLow-fb2be7db-b687-4b6f-998d-317434b45485	Alarm "TargetTracking-service/default/fraudguard-api-AlarmLow-fb2be7db-b687-4b6f-998d-317434b45485" deleted
+2026-12-02T02:48:40.189000+00:00	default/fraudguard-api/RollbackAlarm	Alarm "default/fraudguard-api/RollbackAlarm" deleted

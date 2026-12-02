@@ -1,0 +1,10 @@
+{
+ "service_status": "INACTIVE",
+ "ecs_services_left": [],
+ "load_balancers_left": [],
+ "ecr_repos_left": [
+  "studyhelper"
+ ],
+ "fraudguard_secrets_left": [],
+ "checked_at": "2026-12-01 21:50:27 Eastern Standard Time"
+}

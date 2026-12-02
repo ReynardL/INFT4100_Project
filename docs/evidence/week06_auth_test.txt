@@ -1,0 +1,10 @@
+Week 6 auth test against https://fr-bfb178f7b1d84d67aa3891ef91644659.ecs.us-east-1.on.aws (2026-12-01 21:37 EST)
+
+$ curl /health  (no key)
+{"status":"ok"}  -> HTTP 200
+$ curl -X POST /predict  (no X-API-Key header)
+{"detail":[{"type":"missing","loc":["header","x-api-key"],"msg":"Field required","input":null}]}  -> HTTP 422
+$ curl -X POST /predict -H "X-API-Key: wrong-key"
+{"detail":"Invalid API key"}  -> HTTP 401
+$ curl -X POST /predict -H "X-API-Key: <raw key from Exercise 6.1>"
+{"isFraud":true,"fraud_probability":0.97}  -> HTTP 200

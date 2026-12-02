@@ -1,0 +1,23 @@
+{
+ "running_count_now": 1,
+ "desired_count_now": 1,
+ "scaling_activities": [],
+ "service_events": [
+  {
+   "at": "2026-12-01 21:37:15.370000-05:00",
+   "message": "(service fraudguard-api) has reached a steady state."
+  },
+  {
+   "at": "2026-12-01 21:37:15.369000-05:00",
+   "message": "(service fraudguard-api) (deployment ecs-svc/0167707312923132163) deployment completed."
+  },
+  {
+   "at": "2026-12-01 21:37:04.579000-05:00",
+   "message": "(service fraudguard-api) registered 1 targets in (target-group arn:aws:elasticloadbalancing:us-east-1:842675996509:targetgroup/ecs-gateway-tg-0cd196f43b770304b/8aab28e2ae5a2aa6)"
+  },
+  {
+   "at": "2026-12-01 21:36:36.457000-05:00",
+   "message": "(service fraudguard-api) has started 1 tasks: (task 79a39f37e5a74bb2a7c7f8f049fa9d99)."
+  }
+ ]
+}
